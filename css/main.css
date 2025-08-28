@@ -1,0 +1,18 @@
+        h2, table, thead {
+            text-align: center;
+            margin: 20px auto;
+            text-transform: capitalize;
+        }
+        tbody tr:hover{
+            background-color: #e0f2fe;
+            transition: background-color 0.3s ease;
+        }
+        thead tr:hover{
+             background-color: #1985ce;
+            transition: background-color 0.3s ease;
+        }
+        td:hover{
+             background-color: #0ce92a;
+            transition: background-color 0.3s ease;
+        }
+    
